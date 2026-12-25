@@ -73,6 +73,8 @@ body { -webkit-font-smoothing: antialiased; }
 .price-name { font-size: 1.1rem; font-weight: 700; letter-spacing: 0; }
 .price { margin-top: .65rem; }
 .price span { font-family: var(--sans); font-size: .94rem; font-style: normal; }
+.price-equivalent { margin: .5rem 0 0; color: var(--forest); font-size: .94rem; font-weight: 600; }
+html:not([lang="ar"]) .price-equivalent { display: none; }
 .tier-intro, .price-card ul { font-size: .84rem; }
 .tier-intro { min-height: 60px; }
 .price-card ul { min-height: 150px; }

@@ -26,9 +26,10 @@
     },
     plan: {
       unsure: ['Not decided yet', 'لم أحدد بعد'],
-      halaqah: ['Halaqah — $7/hour', 'الحلقة — 7 دولارات للساعة'],
-      private: ['Private — $10/hour', 'الفردية — 10 دولارات للساعة'],
-      excellence: ['Excellence — $15/hour', 'التميّز — 15 دولارًا للساعة']
+      // Priced labels come from js/pricing.js, so the email matches the page.
+      halaqah: window.FaseehTranslations['booking.planHalaqah'],
+      private: window.FaseehTranslations['booking.planPrivate'],
+      excellence: window.FaseehTranslations['booking.planExcellence']
     },
     age: {
       under7: ['Under 7', 'أقل من 7 سنوات'],

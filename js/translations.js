@@ -1,4 +1,4 @@
-/* Shared website copy. Add matching English and Arabic entries when adding content.
+/* Shared website copy. Prices live in js/pricing.js. Add matching English and Arabic entries when adding content.
    Arabic speaks to Arabic-speaking learners and parents in natural Modern Standard
    Arabic. Adapt audience assumptions; English-support messaging belongs to English.
    Teacher language qualifications remain factual in both versions.
@@ -92,13 +92,12 @@ window.FaseehTranslations = {
   'approach.step3Desc': ['Receive a clear learning path shaped around your needs.', 'يضع المعلم خطة واضحة تراعي مستواك وأهدافك.'],
   'approach.step4': ['Start learning', 'ابدأ التعلم'],
   'approach.step4Desc': ['Choose your lesson length and build steady progress.', 'اختر مدة الحصص وانتظم في التعلّم لتتقدّم خطوة بخطوة.'],
-  'pricing.eyebrow': ['Clear hourly pricing', 'أسعار واضحة بالساعة'],
+  'pricing.eyebrow': ['Clear per-lesson pricing', 'أسعار واضحة لكل حصة'],
   'pricing.title': ['Choose the support', 'اختر الباقة'],
   'pricing.titleEm': ['that fits you.', 'التي تناسبك.'],
-  'pricing.intro': ['Simple hourly rates with flexible lesson lengths and frequency.', 'أسعار واضحة بالساعة مع مرونة في مدة الدروس وعددها.'],
-  'pricing.clarity': ['Prices are per hour, not per month.', 'الأسعار بالساعة وليست بالشهر.'],
-  'pricing.schedule': ['Choose 30-minute or 1-hour lessons and set the frequency around your schedule.', 'اختر حصصًا مدتها نصف ساعة أو ساعة، وحدد عددها ومواعيدها بما يناسب وقتك.'],
-  'pricing.unit': ['per hour', 'للساعة'],
+  'pricing.intro': ['One clear price per 30-minute lesson. A one-hour class counts as two lessons.', 'سعر واحد واضح لكل حصة مدتها 30 دقيقة، وتُحسب الساعة الكاملة بحصتين.'],
+  'pricing.clarity': ['Prices are in US dollars, per 30-minute lesson.', 'الأسعار بالدرهم الإماراتي للحصة الواحدة، ومعها السعر بالدولار الأمريكي.'],
+  'pricing.schedule': ['Your monthly package is the number of lessons you choose × the lesson price.', 'الباقة الشهرية = عدد الحصص التي تختارها × سعر الحصة.'],
   'pricing.halaqah': ['Halaqah', 'الحلقة'],
   'pricing.halaqahDesc': ['An accessible starting point for guided Quran learning.', 'تعلّم القرآن مع مجموعة صغيرة بإشراف المعلم.'],
   'pricing.group': ['Small groups of up to 4 students', 'مجموعات صغيرة لا تتجاوز 4 طلاب'],
@@ -186,16 +185,14 @@ window.FaseehTranslations = {
   'closing.noCommitment': ['FREE Assessment & Trial Session. No commitment.', 'تحديد مستوى وحصة تجريبية مجانًا، دون إلزام بالاشتراك.'],
   'footer.tagline': ['Online Quran education for non-Arabic-speaking Muslims—taught with clarity, care and patience.', 'تعليم القرآن والتجويد عبر الإنترنت للصغار والكبار، بشرح مبسّط ومتابعة تراعي كل طالب.'],
   'footer.taglineHome': ['Online Quran education for non-Arabic speaking Muslims—taught with clarity, care and patience.', 'تعليم القرآن والتجويد عبر الإنترنت للصغار والكبار، بشرح مبسّط ومتابعة تراعي كل طالب.'],
-  'footer.locationShort': ['Cairo, Egypt · Online worldwide', 'مقرنا القاهرة · نعلّم عن بُعد حول العالم'],
+  'footer.locationShort': ['Online lessons worldwide', 'نعلّم عن بُعد حول العالم'],
   'footer.explore': ['Explore', 'روابط مهمة'],
   'footer.connect': ['Connect', 'تواصل معنا'],
   'footer.email': ['Email: faseehacademy3@gmail.com', 'البريد الإلكتروني: faseehacademy3@gmail.com'],
   'footer.emailLabel': ['Email:', 'البريد الإلكتروني:'],
   'footer.review': ['Leave a review', 'اكتب رأيك'],
-  'footer.based': ['Based in', 'مقرنا'],
-  'footer.cairo': ['Cairo, Egypt', 'القاهرة، مصر'],
+  'footer.where': ['Where we teach', 'أين نعلّم؟'],
   'footer.expanding': ['Expanding to Abu Dhabi, UAE', 'نعمل على التوسع في أبوظبي، الإمارات'],
-  'footer.worldwide': ['Teaching learners worldwide', 'نعلّم الطلاب حول العالم'],
   'footer.motto': ['Learning the words that light the heart.', 'نتعلّم القرآن، فتستنير به القلوب.'],
   'about.title': ['About Faseeh Academy', 'عن أكاديمية فصيح'],
   'about.description': ['About Faseeh Academy and our personalized online Quran, Tajweed and Arabic reading programs for non-Arabic-speaking learners.', 'تعرّف على أكاديمية فصيح وبرامجها لتعليم القرآن والتجويد والقراءة والكتابة، عبر الإنترنت وبما يناسب مستوى كل طالب وأهدافه.'],

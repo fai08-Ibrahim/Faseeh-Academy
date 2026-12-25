@@ -4,7 +4,7 @@
 
 ## Before accepting real enquiries
 
-1. Publish the website, including `booking.html`, `css/booking.css`, `js/booking-copy.js`, and `js/booking-form.js`.
+1. Publish the website, including `booking.html`, `css/booking.css`, `js/booking-copy.js`, `js/pricing.js`, and `js/booking-form.js`.
 2. Submit a clearly labelled test request from the published booking page using an email address you control. Do not enter a real student's information for this test.
 3. Open the FormSubmit activation message sent to `faseehacademy3@gmail.com` and confirm the academy address. Check spam if needed. FormSubmit requires this one-time activation; it cannot be completed from the website code.
 4. Submit a second test from both English and Arabic. Confirm that the academy receives a readable table, an informative subject, and the correct Reply-To address. Reply to the test email to verify the response reaches the requester.
@@ -16,9 +16,9 @@ Until activation is complete, the provider may hold submissions instead of deliv
 
 The email subject identifies Faseeh, a free assessment request, the contact's name, selected program and tier, and interface language. Arabic requests use a natural Arabic subject. For example:
 
-> Faseeh Academy | Free assessment | Amina | Quran Memorization | Halaqah — $7/hour | EN
+> Faseeh Academy | Free assessment | Amina | Quran Memorization | Halaqah — $4/lesson (30 min) | EN
 
-> فصيح | طلب تحديد مستوى مجاني | آمنة | حفظ القرآن الكريم | الحلقة — 7 دولارات للساعة | AR
+> فصيح | طلب تحديد مستوى مجاني | آمنة | حفظ القرآن الكريم | الحلقة — 20 درهمًا للحصة (أو 4 دولارات) | AR
 
 The table contains a request reference, contact name and email, student age group, program, preferred tier, current level, country, preferred times, optional notes, reply language, consent, source, and submission time in UTC. The Reply-To header is the requester's email, so the academy can reply directly. These are requests to arrange an assessment, not confirmed appointments or subscriptions.
 

@@ -6,7 +6,7 @@ import vm from 'node:vm';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const context = vm.createContext({ window: {} });
-for (const file of ['js/translations.js', 'js/booking-copy.js']) {
+for (const file of ['js/translations.js', 'js/booking-copy.js', 'js/pricing.js']) {
   vm.runInContext(await readFile(path.join(root, file), 'utf8'), context, { filename: file });
 }
 const dictionary = context.window.FaseehTranslations;
@@ -32,6 +32,10 @@ for (const file of (await readdir(root)).filter((name) => name.endsWith('.html')
     for (const key of keys.split('|').filter((value) => value !== '_')) {
       if (!dictionary[key]) errors.push(`${file}: unknown translation key ${key}`);
     }
+  }
+  // Prices in the HTML are the no-JavaScript text; keep them equal to pricing.js.
+  for (const [, key, text] of html.matchAll(/data-i18n="((?:pricing|booking)\.[^"]+)"[^>]*>([^<]*)</g)) {
+    if (/[$]\d/.test(dictionary[key]?.[0] || '') && text !== dictionary[key][0]) errors.push(`${file}: outdated price text for ${key}`);
   }
   for (const [, attr] of html.matchAll(/(?:href|src)="([^"]+)"/g)) {
     if (/^(?:https?:|mailto:|data:|#|\?)/i.test(attr)) continue;

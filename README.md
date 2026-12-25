@@ -12,6 +12,7 @@ A static website with shared styles and small JavaScript components. No build st
 - `css/i18n.css`: Arabic typography, language switch, and right-to-left adjustments.
 - `js/data/teachers.js`: editable bilingual teacher records. The rendering and navigation code stays in `js/teachers.js`.
 - `js/translations.js` and `js/i18n.js`: site translations and language selection.
+- `js/pricing.js`: lesson prices for both languages, used by the plans section, booking form and enquiry email. Edit amounts here, then update the matching English text in `index.html` and `booking.html`.
 - `js/booking-copy.js` and `js/booking-form.js`: bilingual booking content and serverless email submission.
 
 Keep profile content in the data file rather than copying cards in HTML. See [the teacher editing guide](docs/teacher-profiles.md) for adding, hiding, or replacing teachers and photos.
