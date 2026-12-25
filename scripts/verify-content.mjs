@@ -35,7 +35,7 @@ for (const file of (await readdir(root)).filter((name) => name.endsWith('.html')
   }
   // Prices in the HTML are the no-JavaScript text; keep them equal to pricing.js.
   for (const [, key, text] of html.matchAll(/data-i18n="((?:pricing|booking)\.[^"]+)"[^>]*>([^<]*)</g)) {
-    if (/[$]\d/.test(dictionary[key]?.[0] || '') && text !== dictionary[key][0]) errors.push(`${file}: outdated price text for ${key}`);
+    if (/[$]\d/.test(dictionary[key]?.[0] || '') && text.replaceAll('&nbsp;', '\u00a0') !== dictionary[key][0]) errors.push(`${file}: outdated price text for ${key}`);
   }
   for (const [, attr] of html.matchAll(/(?:href|src)="([^"]+)"/g)) {
     if (/^(?:https?:|mailto:|data:|#|\?)/i.test(attr)) continue;

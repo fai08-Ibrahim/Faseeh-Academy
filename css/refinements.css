@@ -71,10 +71,13 @@ body { -webkit-font-smoothing: antialiased; }
 .price-card { border-radius: var(--card-radius); padding: 2rem; min-height: 490px; box-shadow: 0 18px 40px rgba(0,0,0,.12); }
 .price-badge { inset-inline-end: 1.3rem; right: auto; top: -.8rem; padding: .4rem .8rem; border: 1px solid rgba(226,201,131,.45); border-radius: 30px; font-size: .6rem; }
 .price-name { font-size: 1.1rem; font-weight: 700; letter-spacing: 0; }
-.price { margin-top: .65rem; }
-.price span { font-family: var(--sans); font-size: .94rem; font-style: normal; }
+.price { display: block; margin-top: .65rem; }
+.price strong { margin-inline-end: .55rem; }
+.price span { display: inline-block; font-family: var(--sans); font-size: .94rem; font-style: normal; }
 .price-equivalent { margin: .5rem 0 0; color: var(--forest); font-size: .94rem; font-weight: 600; }
 html:not([lang="ar"]) .price-equivalent { display: none; }
+.price-monthly { margin-top: .7rem; color: rgba(18,34,29,.78); font-size: .8rem; line-height: 1.6; }
+.price-monthly p { margin: .35rem 0 0; }
 .tier-intro, .price-card ul { font-size: .84rem; }
 .tier-intro { min-height: 60px; }
 .price-card ul { min-height: 150px; }

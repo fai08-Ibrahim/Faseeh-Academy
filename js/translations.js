@@ -97,7 +97,7 @@ window.FaseehTranslations = {
   'pricing.titleEm': ['that fits you.', 'التي تناسبك.'],
   'pricing.intro': ['One clear price per 30-minute lesson. A one-hour class counts as two lessons.', 'سعر واحد واضح لكل حصة مدتها 30 دقيقة، وتُحسب الساعة الكاملة بحصتين.'],
   'pricing.clarity': ['Prices are in US dollars, per 30-minute lesson.', 'الأسعار بالدرهم الإماراتي للحصة الواحدة، ومعها السعر بالدولار الأمريكي.'],
-  'pricing.schedule': ['Your monthly package is the number of lessons you choose × the lesson price.', 'الباقة الشهرية = عدد الحصص التي تختارها × سعر الحصة.'],
+  'pricing.schedule': ['Monthly package = lessons a week × 4 weeks × lesson price.', 'الباقة الشهرية = عدد الحصص في الأسبوع × 4 أسابيع × سعر الحصة.'],
   'pricing.halaqah': ['Halaqah', 'الحلقة'],
   'pricing.halaqahDesc': ['An accessible starting point for guided Quran learning.', 'تعلّم القرآن مع مجموعة صغيرة بإشراف المعلم.'],
   'pricing.group': ['Small groups of up to 4 students', 'مجموعات صغيرة لا تتجاوز 4 طلاب'],

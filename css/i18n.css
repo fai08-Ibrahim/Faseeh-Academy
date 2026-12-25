@@ -38,9 +38,7 @@ html[dir="rtl"] .hero-shade { background: linear-gradient(270deg, rgba(3,27,21,.
 html[dir="rtl"] .faq-item button { text-align: right; }
 html[dir="rtl"] .faq-item.open > div > p { padding: 0 0 1.6rem 3.2rem; }
 html[dir="rtl"] .story-slider { border-left: 0; border-right: 1px solid var(--line); }
-html[lang="ar"] .price { display: block; }
-html[lang="ar"] .price strong { margin-inline-end: .55rem; font-size: 2.7rem; line-height: 1.3; white-space: nowrap; }
-html[lang="ar"] .price span { display: inline-block; }
+html[lang="ar"] .price strong { font-size: 2.7rem; line-height: 1.3; white-space: nowrap; }
 html[dir="rtl"] .hero-note-stats strong { direction: ltr; unicode-bidi: isolate; }
 html[dir="rtl"] .footer a[href^="mailto:"] { unicode-bidi: plaintext; }
 html[dir="rtl"] .footer-bottom p:last-child { text-align: start; }
