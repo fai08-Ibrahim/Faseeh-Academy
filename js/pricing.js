@@ -9,7 +9,7 @@
   const weeksPerMonth = 4;
   const plans = {
     Halaqah: { name: ['Halaqah', 'الحلقة'], usd: 4, aed: 20, arabicUsd: 4 },
-    Private: { name: ['Private', 'الفردية'], usd: 6, aed: 30, arabicUsd: 6 },
+    Private: { name: ['Private', 'الخاصة'], usd: 6, aed: 30, arabicUsd: 6 },
     Excellence: { name: ['Excellence', 'التميّز'], usd: 8, aed: 45, arabicUsd: 8 }
   };
 
